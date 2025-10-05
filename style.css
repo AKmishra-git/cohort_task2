@@ -1,0 +1,578 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: cursive;
+    font-weight: 1200;
+    color: rgba(233, 133, 133, 0.939);
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: lightblue;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+
+}
+
+
+
+#card1{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+
+}
+
+#card1 img{
+    margin-top: 10px;
+    object-fit: cover;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+  
+
+}
+
+#card1 h2{
+    margin-top: 8px;
+}
+
+#card1 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue
+    
+    
+}
+
+#button1{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#button2{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card1 button:hover{
+    background-color: red
+}
+
+#card2{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card2 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card2 h2{
+    margin-top: 8px;
+}
+
+#card2 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button3{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button4{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card2 button:hover{
+    background-color: red;
+
+}
+
+
+
+#card3{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card3 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card3 h2{
+    margin-top: 8px;
+}
+
+#card3 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button5{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button6{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card3 button:hover{
+    background-color: red;
+
+}
+
+
+#card4{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card4 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card4 h2{
+    margin-top: 8px;
+}
+
+#card4 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button7{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button8{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card4 button:hover{
+    background-color: red;
+
+}
+
+#card5{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card5 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card5 h2{
+    margin-top: 8px;
+}
+
+#card5 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button9{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button10{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card5 button:hover{
+    background-color: red;
+
+}
+
+#card6{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card6 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card6 h2{
+    margin-top: 8px;
+}
+
+#card6 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button11{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button12{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card6 button:hover{
+    background-color: red;
+
+}
+
+#card7{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card7 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card7 h2{
+    margin-top: 8px;
+}
+
+#card7 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button13{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button14{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card7 button:hover{
+    background-color: red;
+
+}
+
+
+#card8{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card8 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card8 h2{
+    margin-top: 8px;
+}
+
+#card8 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button15{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button16{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card8 button:hover{
+    background-color: red;
+
+}
+
+
+#card9{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card9 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card9 h2{
+    margin-top: 8px;
+}
+
+#card9 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button17{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button18{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card9 button:hover{
+    background-color: red;
+
+}
+
+#card10{
+    height: 300px;
+    width: 250px;
+    background-color: rgba(176, 114, 238, 0.888);
+    margin: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px rgba(0, 0, 0, 0.396);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+#card10 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 50px;
+
+}
+
+#card10 h2{
+    margin-top: 8px;
+}
+
+#card10 button{
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+
+}
+
+#button19{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+
+}
+
+#button20{
+    margin-top: 10px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
+
+#card10 button:hover{
+    background-color: red;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
